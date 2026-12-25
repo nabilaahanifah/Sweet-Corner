@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Corner | Dessert Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Header -->
+     <header>
+        <div class="logo">
+            <h1>🧁 Sweet Corner</h1>
+        </div>
+        <nav>
+            <a href="#beranda">Beranda</a>
+            <a href="#produk">Produk</a>
+            <a href="#tentang">Tentang Kami</a>
+            <a href="#kontak">Kontak</a>
+      </nav>
+     </header>
+    <!-- Konten utama -->
+     <main>
+        <!-- Banner -->
+         <section id="beranda">
+            <div class="hero-teks">
+                <p class="kecil">WELCOME TO SWEET CORNER</p>
+                <h2>Sweet Moments,<br><span>Sweet Memories.</span></h2>
+                <p>Temukan Camilan Favoritmu dengan harga terjangkau.</p>
+            </div>
+            <div class="hero-image">
+                <img src="FOTO/banner.jpg" alt="Banner Toko">
+            </div>
+         </section>
+         <!-- Kategori -->
+          <section id="kategori">
+            <h2>Kategori Produk</h2>
+            <ul>
+                <li onclick="pilihKategori('Cake')">🍰 Cake</li>
+                <li onclick="pilihKategori('Dessert')">🍮 Dessert</li>
+                <li onclick="pilihKategori('Snack')">🍪 Snack</li>
+            </ul>
+          </section>
+          <!-- Daftar Produk -->
+           <section id="produk">
+                <h2>Produk Terbaru</h2>
+            <input 
+                type="text"
+                id="input-cari"
+                placeholder="Cari nama produk">
+            <select id="filter-kategori">
+                <option value="semua">Semua</option>
+                <option value="Cake">Cake</option>
+                <option value="Dessert">Dessert</option>
+                <option value="Snack">Snack</option>
+            </select>
+            <div class="daftar-produk" id="daftar-produk">
+                <!-- Produk akan ditampilkan oleh JavaScript -->
+            </div>
+           </section>
+           <section class="keranjang">
+                <h2>Keranjang Belanja</h2>
+            <div id="daftar-keranjang">
+                Belum ada produk.
+            </div>
+            <h3>
+                Total Belanja:
+                <span id="total-belanja">Rp0</span>
+            </h3>
+           </section>
+           <section class="checkout">
+                <h2>Checkout / Pemesanan</h2>
+                <form id="form-checkout">
+                    <label for="nama-pembeli">
+                        Nama Lengkap
+                    </label>
+                    <input
+                        type="text"
+                        id="nama-pembeli"
+                        placeholder="Masukkan nama lengkap">
+                    <label for="telepon">
+                        Nomor Telepon
+                    </label>
+                    <input
+                        type="tel"
+                        id="telepon"
+                        placeholder="Contoh: 081234567891">
+                    <label for="alamat">
+                        Alamat Pengiriman
+                    </label>
+                    <textarea
+                        id="alamat"
+                        placeholder="Masukkan alamat lengkap"
+                    ></textarea>
+                    <label for="pembayaran">
+                        Metode Pembayaran
+                    </label>
+                    <select id="pembayaran">
+                        <option value="">Pilih Metode Pembayaran</option>
+                        <option value="Transfer Bank">Transfer Bank</option>
+                        <option value="COD">Bayar di Tempat (COD)</option>
+                        <option value="E-Wallet">E-Wallet</option>
+                    </select>
+                    <label for="catatan">
+                        Catatan Tambahan
+                    </label>
+                    <textarea
+                        id="catatan"
+                        placeholder="Catatan untuk penjual (opsional)"
+                    ></textarea>
+                    <button type="submit">
+                        Buat Pesanan
+                    </button>
+                </form>
+           </section>
+           <section 
+                class="ringkasan-pesanan"
+                id="ringkasan-pesanan"
+                style="display: none;">
+                <h2>Ringkasan Pesanan</h2>
+                <div id="isi-ringkasan"></div>
+            </section>
+           <!-- Tentang -->
+            <section id="tentang">
+                <h2>Tentang Sweet Corner</h2>
+                <p>
+                    Sweet Corner adalah toko online yang menyediakan
+                    berbagai pilihan cake, dessert, dan snack dengan
+                    rasa lezat serta kualitas terbaik. Kami hadir untuk
+                    memberikan kebahagiaan dalam setiap gigitan.
+                </p>
+            </section>
+     </main>
+     <!-- Footer -->
+      <footer id="kontak">
+        <p>Email : sweetcorner@gmail.com</p>
+        <p>&copy; 2026 Sweet Corner.</p>
+      </footer>
+</body>
+</html>
